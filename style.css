@@ -5,24 +5,27 @@
 }
 
 body {
-    font-family: Arial, sans-serif;
-    background-color: #f4f4f4;
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(135deg, #ffd6e8, #d9f7ff);
+    min-height: 100vh;
     display: flex;
     justify-content: center;
-    margin-top: 50px;
+    align-items: center;
 }
 
 .container {
     width: 500px;
-    background: white;
-    padding: 20px;
-    border-radius: 10px;
-    box-shadow: 0px 0px 10px rgba(0,0,0,0.2);
+    background: rgba(255, 255, 255, 0.95);
+    padding: 25px;
+    border-radius: 25px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
 }
 
 h1 {
     text-align: center;
+    color: #ff69b4;
     margin-bottom: 20px;
+    font-size: 2rem;
 }
 
 .input-section {
@@ -33,58 +36,90 @@ h1 {
 
 input {
     flex: 1;
-    padding: 10px;
+    padding: 12px;
+    border: 2px solid #ffcce5;
+    border-radius: 15px;
+    outline: none;
     font-size: 16px;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #ff69b4;
 }
 
 #addBtn {
-    padding: 10px 15px;
-    background-color: #28a745;
+    background: #ff69b4;
     color: white;
     border: none;
+    padding: 12px 18px;
+    border-radius: 15px;
     cursor: pointer;
-    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
 }
 
 #addBtn:hover {
-    background-color: #218838;
+    transform: scale(1.05);
+    background: #ff4fa3;
+}
+
+#taskList {
+    list-style: none;
 }
 
 li {
-    list-style: none;
-    background: #eee;
-    padding: 10px;
-    margin-bottom: 10px;
+    background: #fff5fa;
+    border: 2px solid #ffe0ef;
+    border-radius: 18px;
+    padding: 12px;
+    margin-bottom: 12px;
 
     display: flex;
     justify-content: space-between;
     align-items: center;
+
+    transition: 0.3s;
+}
+
+li:hover {
+    transform: translateY(-2px);
 }
 
 .completed {
     text-decoration: line-through;
-    color: gray;
+    color: #999;
 }
 
 .buttons {
     display: flex;
-    gap: 5px;
+    gap: 8px;
 }
 
 .complete-btn {
-    background-color: #007bff;
+    background: #8fd3ff;
     color: white;
     border: none;
-    padding: 6px 10px;
+    padding: 8px 12px;
+    border-radius: 12px;
     cursor: pointer;
-    border-radius: 4px;
+    transition: 0.3s;
+}
+
+.complete-btn:hover {
+    background: #69c0ff;
 }
 
 .delete-btn {
-    background-color: red;
+    background: #ff8fab;
     color: white;
     border: none;
-    padding: 6px 10px;
+    padding: 8px 12px;
+    border-radius: 12px;
     cursor: pointer;
-    border-radius: 4px;
+    transition: 0.3s;
+}
+
+.delete-btn:hover {
+    background: #ff6b8e;
 }
