@@ -20,4 +20,4 @@ A simple web application that allows users to manage daily tasks.
 3. Start adding tasks.
 
 ## Author
-Your Name
+Gourinanda S Kumar
